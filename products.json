@@ -1,0 +1,504 @@
+[
+ {
+  "id": "gravel",
+  "profile": "tech",
+  "name": "Gravel GRVL 900",
+  "tagline": "Un vélo pensé pour avaler les pistes, du bitume à la caillasse.",
+  "price": "2 499 €",
+  "img": "/images/gravel.jpg",
+  "modules": [
+   "brief",
+   "hotspots",
+   "levels",
+   "size",
+   "gear",
+   "geo",
+   "workshop",
+   "story",
+   "context",
+   "repair",
+   "ai",
+   "reviews"
+  ],
+  "hot": [
+   {
+    "x": 35,
+    "y": 8,
+    "t": "Selle",
+    "d": "Selle confort ergonomique, réglable en hauteur et en recul."
+   },
+   {
+    "x": 74,
+    "y": 16,
+    "t": "Cintre",
+    "d": "Cintre course : plusieurs prises pour alterner position basse et position relâchée."
+   },
+   {
+    "x": 55,
+    "y": 46,
+    "t": "Cadre carbone",
+    "d": "9,4 kg en taille M, avec une rigidité latérale élevée : la puissance part dans la piste."
+   },
+   {
+    "x": 47,
+    "y": 66,
+    "t": "Pédalier",
+    "d": "Transmission 1x11 et plateau de 40 dents : simple, légère, sans dérailleur avant."
+   },
+   {
+    "x": 22,
+    "y": 64,
+    "t": "Cassette 11-42",
+    "d": "Du sprint à la côte raide, sans jamais manquer de braquet."
+   },
+   {
+    "x": 77,
+    "y": 62,
+    "t": "Freins à disque",
+    "d": "Hydrauliques : un freinage puissant et constant, même sous la pluie."
+   },
+   {
+    "x": 88,
+    "y": 46,
+    "t": "Pneus 700 × 40",
+    "d": "Du confort sur la piste et de l’adhérence sur le bitume."
+   }
+  ],
+  "levels": {
+   "Débutant": "Un vélo polyvalent : position stable, freins à disque puissants. Idéal pour partir sur chemin sans vous poser de questions.",
+   "Passionné": "Cadre carbone, transmission 1x à large plage, gros pneus. Il se règle autant pour la balade longue que pour l’aventure sur plusieurs jours.",
+   "Compétiteur": "Rigidité latérale élevée, géométrie réactive, poids contenu : chaque watt part dans la piste."
+  },
+  "specs": {
+   "Cadre": "Carbone",
+   "Transmission": "1x11, 40 dents",
+   "Cassette": "11-42",
+   "Freins": "Disques hydrauliques",
+   "Pneus": "700 × 40 mm",
+   "Poids": "9,4 kg (taille M)"
+  },
+  "sizes": [
+   [
+    "S",
+    155,
+    174
+   ],
+   [
+    "M",
+    175,
+    184
+   ],
+   [
+    "L",
+    185,
+    200
+   ]
+  ],
+  "chainrings": [
+   38,
+   40,
+   42
+  ],
+  "cassette": [
+   11,
+   42
+  ],
+  "brief": [
+   "Vélo gravel 1x11 en carbone, prêt pour la route et les chemins.",
+   "Cassette 11-42 et freins à disque hydrauliques.",
+   "Montage et réglages possibles en atelier Decathlon."
+  ],
+  "geo": [
+   [
+    "S",
+    "545 mm",
+    "375 mm",
+    "72 cm"
+   ],
+   [
+    "M",
+    "560 mm",
+    "385 mm",
+    "76 cm"
+   ],
+   [
+    "L",
+    "575 mm",
+    "395 mm",
+    "80 cm"
+   ]
+  ],
+  "stock": {
+   "S": "disponible en magasin",
+   "M": "2 en stock près de chez vous",
+   "L": "livraison sous 5 jours"
+  },
+  "slots": [
+   "Demain 10 h",
+   "Demain 14 h 30",
+   "Samedi 9 h"
+  ],
+  "storyTitle": "Votre sortie de samedi",
+  "storyUnit": "km parcourus",
+  "storyMax": 80,
+  "story": [
+   [
+    0,
+    "7 h 30 : le givre craque sous les pneus, la transmission est silencieuse."
+   ],
+   [
+    20,
+    "Km 20 : le bitume laisse place au chemin, les pneus de 40 mm absorbent les cailloux."
+   ],
+   [
+    45,
+    "Km 45 : la côte raide passe sur les dernières dents de la cassette."
+   ],
+   [
+    70,
+    "Km 70 : les freins à disque gardent le contrôle dans la descente."
+   ]
+  ],
+  "ctxTitle": "Pour quelle sortie ?",
+  "ctx": {
+   "Sous la pluie": [
+    [
+     "Garde-boue clipsables",
+     "pour rester propre sans percer le cadre"
+    ],
+    [
+     "Éclairage avant et arrière",
+     "pour rester visible quand le ciel est gris"
+    ],
+    [
+     "Gants imperméables",
+     "pour garder le contrôle des freins"
+    ]
+   ],
+   "Longue distance": [
+    [
+     "Sacoche de cadre",
+     "pour emporter vivres et outils"
+    ],
+    [
+     "Second porte-bidon",
+     "pour tenir 80 km sans arrêt"
+    ],
+    [
+     "Mini-pompe et kit de réparation",
+     "pour les crevaisons loin de tout"
+    ]
+   ],
+   "Bikepacking": [
+    [
+     "Sacoche de selle",
+     "pour le couchage et les vêtements"
+    ],
+    [
+     "Sacoche de guidon",
+     "pour le matériel à portée de main"
+    ],
+    [
+     "Éclairage rechargeable",
+     "pour les arrivées tardives"
+    ]
+   ]
+  },
+  "repair": {
+   "label": "Réparabilité (exemple)",
+   "score": "8/10",
+   "parts": [
+    "Pièces détachées : chaîne, cassette, freins, câbles",
+    "Réparation et réglages en atelier Decathlon",
+    "Cadre carbone : diagnostic avant toute réparation"
+   ],
+   "reprise": {
+    "price": 2499,
+    "perYear": 0.13,
+    "floor": 0.25
+   }
+  },
+  "ph": "Ex. : 2 sorties par mois, 40 km, un peu de chemin",
+  "caveat": "Un vélo polyvalent n’égale pas un vélo de course pur : en compétition, un modèle plus spécialisé ira plus vite.",
+  "reviews": [
+   {
+    "id": 1,
+    "who": "Camille",
+    "stars": 5,
+    "text": "Premier gravel, hyper facile à prendre en main. Stable sur les chemins, même sous la pluie. Les freins à disque rassurent."
+   },
+   {
+    "id": 2,
+    "who": "Mehdi",
+    "stars": 4,
+    "text": "Très léger et rigide, je gagne du temps sur mes sorties de 80 km. Pneus un peu justes pour le sable."
+   },
+   {
+    "id": 3,
+    "who": "Julie",
+    "stars": 3,
+    "text": "Montage en atelier rapide, mais la selle d’origine ne me convient pas. Pensez à la changer."
+   },
+   {
+    "id": 4,
+    "who": "Anaïs",
+    "stars": 5,
+    "text": "Utilisé en bikepacking pendant 5 jours : transmission sans souci, la gamme 11-42 grimpe tout."
+   },
+   {
+    "id": 5,
+    "who": "Paul",
+    "stars": 2,
+    "text": "Le vélo est bien, mais la livraison a été en retard et le service client a mis du temps à répondre."
+   },
+   {
+    "id": 6,
+    "who": "Sofiane",
+    "stars": 5,
+    "text": "Je fais de la course gravel : très bon rendement, précis en descente, aucun flex du cadre."
+   }
+  ]
+ },
+ {
+  "id": "socks",
+  "profile": "cozy",
+  "name": "Chaussettes Confort Marche",
+  "tagline": "Des mailles douces qui accompagnent chaque pas.",
+  "price": "7,99 € les 2 paires",
+  "img": "/images/socks.jpg",
+  "modules": [
+   "brief",
+   "hotspots",
+   "packs",
+   "resist",
+   "shoe",
+   "story",
+   "context",
+   "repair",
+   "ai",
+   "reviews",
+   "care"
+  ],
+  "hot": [
+   {
+    "x": 72,
+    "y": 5,
+    "t": "Revers élastique",
+    "d": "Il tient sans serrer et ne glisse pas pendant l’effort."
+   },
+   {
+    "x": 70,
+    "y": 15,
+    "t": "Bandes contrastées",
+    "d": "Le look rétro-sport, qui se remarque sans en faire trop."
+   },
+   {
+    "x": 65,
+    "y": 39,
+    "t": "Maille côtelée",
+    "d": "Les côtes verticales épousent la jambe et laissent respirer la peau."
+   },
+   {
+    "x": 90,
+    "y": 66,
+    "t": "Talon renforcé",
+    "d": "Moins de frottements, donc moins d’ampoules et une durée de vie plus longue."
+   },
+   {
+    "x": 51,
+    "y": 82,
+    "t": "Semelle matelassée",
+    "d": "Elle absorbe les chocs à chaque pas, même après 20 km."
+   },
+   {
+    "x": 12,
+    "y": 64,
+    "t": "Pointe confortable",
+    "d": "Une pointe pensée pour ne créer aucun point de pression dans la chaussure."
+   }
+  ],
+  "colors": [
+   [
+    "Vert sapin",
+    "#2e6b4a"
+   ],
+   [
+    "Corail",
+    "#e4572e"
+   ],
+   [
+    "Bleu nuit",
+    "#24406b"
+   ]
+  ],
+  "shoes": [
+   [
+    "35-38",
+    "S"
+   ],
+   [
+    "39-42",
+    "M"
+   ],
+   [
+    "43-46",
+    "L"
+   ]
+  ],
+  "story": [
+   [
+    0,
+    "Vos pieds sont au chaud, la maille est douce."
+   ],
+   [
+    5,
+    "Après 5 km, la maille respirante évacue la transpiration."
+   ],
+   [
+    12,
+    "Après 12 km, le talon renforcé limite les frottements."
+   ],
+   [
+    20,
+    "Après 20 km, la semelle matelassée absorbe encore les chocs."
+   ]
+  ],
+  "care": [
+   "Lavage à 30 °C",
+   "Pas de sèche-linge",
+   "Retourner avant lavage"
+  ],
+  "brief": [
+   "Chaussettes côtelées qui tiennent sans serrer.",
+   "Talon renforcé et semelle matelassée.",
+   "Lot de 2, 6 ou 10 paires."
+  ],
+  "levels": {
+   "Débutant": "Des chaussettes simples et confortables pour marcher tous les jours.",
+   "Passionné": "Maille côtelée, talon renforcé et semelle matelassée : elles tiennent sur la durée.",
+   "Compétiteur": "Maintien et amorti constants, mais pour la course intensive, préférez un modèle technique."
+  },
+  "packs": [
+   {
+    "n": 2,
+    "price": 7.99
+   },
+   {
+    "n": 6,
+    "price": 19.99
+   },
+   {
+    "n": 10,
+    "price": 29.99
+   }
+  ],
+  "resist": [
+   [
+    "Lavages",
+    "60 cycles à 30 °C",
+    90
+   ],
+   [
+    "Talon renforcé",
+    "4/5",
+    80
+   ],
+   [
+    "Élasticité après 20 lavages",
+    "95 %",
+    95
+   ],
+   [
+    "Séchage rapide",
+    "3/5",
+    60
+   ]
+  ],
+  "ctxTitle": "Pour quelle activité ?",
+  "ctx": {
+   "Marche en ville": [
+    [
+     "Semelles amortissantes",
+     "pour les longues journées debout"
+    ],
+    [
+     "Chaussures respirantes",
+     "pour éviter l’humidité"
+    ]
+   ],
+   "Randonnée": [
+    [
+     "Paire de rechange",
+     "pour changer à la pause"
+    ],
+    [
+     "Pansements anti-ampoules",
+     "pour réagir dès la première gêne"
+    ],
+    [
+     "Guêtres légères",
+     "pour garder les pieds au sec"
+    ]
+   ],
+   "Sport en salle": [
+    [
+     "Sac de sport ventilé",
+     "pour ne pas garder l’humidité"
+    ],
+    [
+     "Serviette microfibre",
+     "pour se sécher vite"
+    ]
+   ]
+  },
+  "repair": {
+   "label": "Seconde vie",
+   "score": "Recyclable",
+   "parts": [
+    "Talon usé : raccommodage facile",
+    "Chaussette orpheline : réutilisable en chiffon",
+    "Collecte textile : dépôt en magasin (exemple)"
+   ]
+  },
+  "ph": "Ex. : je marche 1 h par jour en ville",
+  "caveat": "La maille fine s’use plus vite sur terrain très abrasif : en randonnée intensive, choisissez une chaussette renforcée.",
+  "reviews": [
+   {
+    "id": 1,
+    "who": "Léa",
+    "stars": 5,
+    "text": "Super confortables pour marcher toute la journée en ville, elles ne glissent pas."
+   },
+   {
+    "id": 2,
+    "who": "Hugo",
+    "stars": 4,
+    "text": "Pris pour la randonnée : le talon tient bien après 15 km, un peu chaudes en été."
+   },
+   {
+    "id": 3,
+    "who": "Nina",
+    "stars": 3,
+    "text": "La taille est petite, prenez la pointure au-dessus."
+   },
+   {
+    "id": 4,
+    "who": "Marc",
+    "stars": 5,
+    "text": "Lavées 40 fois, aucune bouloche, la maille garde sa forme."
+   },
+   {
+    "id": 5,
+    "who": "Zoé",
+    "stars": 2,
+    "text": "Un trou au talon après 3 mois de running intensif."
+   },
+   {
+    "id": 6,
+    "who": "Karim",
+    "stars": 4,
+    "text": "Parfaites pour un premier lot, bon rapport qualité-prix."
+   }
+  ]
+ }
+]
